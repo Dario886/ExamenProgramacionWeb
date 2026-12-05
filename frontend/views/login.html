@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio de sesion</title>
+<!-- Vinculo el archivo CSS -->
+    <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Catalogo de automoviles</h1>
+        <h2>Iniciar sesion</h2>
+        <!--Identifica el formulario de inicio de sesion-->
+        <form id="formLogin">
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="contrasena">Contraseña:</label>
+            <input type="password" id="contrasena" name="contrasena" required>
+            <button type="submit">Iniciar sesión</button>
+        </form>
+<!-- aqui es donde apareceran los mensajes del servidor-->
+        <p id="mensaje"></p>
+    </div>
+    <!-- Vinculo el archivo JS -->
+     <!--conecta el formulario con la ruta POST-->
+    <script src="/js/login.js"></script>
+</body>
+</html>
